@@ -6,7 +6,7 @@
 
 ## Testing approach
 
-The group ran the program and entered normal, invalid and empty inputs. The screenshots were reviewed to identify the feature being exercised and the output displayed. The tests below report only what is visible in that evidence. A screenshot showing a message is not treated as proof of an unshown behaviour.
+Our group ran the program and entered normal, invalid and empty inputs. The screenshots were reviewed to identify the feature being exercised and the output displayed. The tests below report only what is visible in that evidence. A screenshot showing a message is not treated as proof of an unshown behaviour.
 
 ## Manual test results
 
