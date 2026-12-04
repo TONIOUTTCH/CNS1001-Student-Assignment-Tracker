@@ -71,8 +71,6 @@ The project uses Python's built-in libraries:
 - `re` – Used to validate course code formats.
 - `datetime` – Used to validate assignment due dates.
 
-No external libraries are required.
-
 ## 8. Sample Inputs and Outputs
 
 **Sample assignment information:**
@@ -116,7 +114,7 @@ The following tests were used to check the program's functionality:
 
 During the development of this project, the group worked on understanding how to organize a Python program using functions, lists, and dictionaries.
 
-Some challenges included validating user input, handling incorrect dates, organizing the menu system, and ensuring that the program returned to the menu after completing an operation.
+Some challenges included validating user input, handling incorrect dates, organizing the menu system, and ensuring that the program returned to the menu after completing an operation and also working in seperate locations as a group.
 
 The project helped the group improve its understanding of Python programming, problem-solving, debugging, teamwork, and program testing.
 
@@ -124,7 +122,8 @@ The project helped the group improve its understanding of Python programming, pr
 
 AI tools were consulted for programming concept explanations, syntax clarification, and debugging assistance during development.
 
-Any AI assistance used must be accurately disclosed in accordance with the course project guidelines. The group should review the final code and documentation and ensure that the submitted work reflects its own understanding and contributions.
+We asked the ai to check for any mistakes and correct them.
+The ai also assisted with understanding the concepts before we drafted any of our line of codes.
 
 **References:**
 - Python Software Foundation. (n.d.). *Python documentation*. https://docs.python.org/3/
