@@ -111,7 +111,6 @@ The following tests were used to check the program's functionality:
 | T10 | Delete an assignment | Selected assignment is removed |
 | T11 | View summary | Program displays assignment statistics |
 
-Testing evidence, including screenshots of program outputs, should be included with the project submission.
 
 ## 10. Challenges and Lessons Learned
 
